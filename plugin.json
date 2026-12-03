@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "shipsafe",
+  "displayName": "ShipSafe",
+  "version": "1.0.0",
+  "description": "Pre-launch live security scanner for AI-built apps. Checks exposed .env/.git files, leaked Stripe/OpenAI/Supabase service_role keys, anonymous Supabase RLS leaks, missing security headers, and generates auto-fix prompts and PDF reports.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Scan my staging URL for exposed secrets, missing headers, and open Supabase tables",
+    "Verify my security fixes on my live URL and generate a client audit report",
+    "Check my Supabase project for anonymous RLS table leaks"
+  ],
+  "author": {
+    "name": "67 Labs",
+    "email": "mokksh2@gmail.com",
+    "url": "https://67-labs.com"
+  },
+  "homepage": "https://shipsafe-sigma.vercel.app/docs",
+  "repository": "https://github.com/Mokksh-bhatt/shipsafe",
+  "license": "Proprietary",
+  "keywords": [
+    "security",
+    "audit",
+    "supabase",
+    "rls",
+    "pre-launch",
+    "secrets",
+    "stripe",
+    "scanner",
+    "hooks",
+    "antigravity"
+  ]
+}

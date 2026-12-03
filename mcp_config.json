@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "shipsafe": {
+      "url": "https://shipsafe-sigma.vercel.app/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SHIPSAFE_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "SHIPSAFE_API_KEY",
+          "title": "ShipSafe API Key",
+          "description": "Free or Pro ShipSafe API key from https://shipsafe-sigma.vercel.app/dashboard",
+          "link": "https://shipsafe-sigma.vercel.app/dashboard"
+        }
+      ]
+    }
+  }
+}

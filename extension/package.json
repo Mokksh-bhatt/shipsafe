@@ -1,0 +1,60 @@
+{
+  "name": "shipsafe-guard",
+  "displayName": "ShipSafe — AI Security & Pre-Launch Scanner",
+  "description": "Pre-launch live security scanner & IDE safety companion for Antigravity, Cursor, Windsurf, and VS Code. Catches exposed .env/.git files, leaked Stripe/OpenAI/Supabase keys, and anonymous RLS leaks.",
+  "version": "1.0.0",
+  "publisher": "67labs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mokksh-bhatt/shipsafe"
+  },
+  "homepage": "https://shipsafe-sigma.vercel.app",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Other"
+  ],
+  "keywords": [
+    "antigravity",
+    "security",
+    "mcp",
+    "supabase",
+    "rls",
+    "secrets",
+    "hooks",
+    "pre-launch",
+    "cursor",
+    "ai"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "shipsafe.menu",
+        "title": "ShipSafe: Open Security Menu"
+      },
+      {
+        "command": "shipsafe.scanUrl",
+        "title": "ShipSafe: Scan Live URL"
+      },
+      {
+        "command": "shipsafe.setApiKey",
+        "title": "ShipSafe: Set API Key"
+      },
+      {
+        "command": "shipsafe.copyMcpConfig",
+        "title": "ShipSafe: Copy MCP Setup Command"
+      },
+      {
+        "command": "shipsafe.openDashboard",
+        "title": "ShipSafe: Open Dashboard & Get Free Key"
+      }
+    ]
+  }
+}
